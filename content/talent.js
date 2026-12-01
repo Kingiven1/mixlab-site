@@ -75,6 +75,14 @@ export default [
   },
   {
     status: 'published',
+    name: 'Gloria Gyakari',
+    aka: 'DJ First Lady',
+    role: 'Co-Founder & CEO, AmpSpot',
+    bio: 'Co-founder and CEO of AmpSpot and one of the producers of The Mix Lab. A UX researcher and product lead by trade, she builds human-centered technology that expands gig access and helps DJs grow as businesses.',
+    photo: null, // no headshot in the program PDF yet; initials show until one arrives
+  },
+  {
+    status: 'published',
     name: 'Akos Antwi',
     role: 'Psychiatric Mental Health Nurse Practitioner',
     bio: 'Board-certified psychiatric mental health nurse practitioner and co-founder of Revive Therapeutic Services, with more than 10 years of inpatient and outpatient experience, including Rhode Island Hospital and Butler Hospital.',
@@ -171,6 +179,33 @@ export default [
     bio: 'Miami open-format DJ and host rooted in Caribbean sounds, R&B and hip-hop. He left corporate banking to DJ full-time and now pairs precise technical mixing with live hosting for brands like Nike and BET.',
     photo: '/img/talent-blink-da-link.webp',
     photoPosition: 'center 30%',
+  },
+  {
+    status: 'published',
+    name: 'Jena Dominique',
+    aka: 'jena së kwa',
+    role: 'DJ & Creative Director',
+    city: 'Bay Area',
+    bio: 'Forbes 30 Under 30 DJ trained at the Beat Junkies Institute of Sound, with sets from Lightning in a Bottle to Johannesburg. She founded Home is for Homies, the global event and YouTube series built around DJ sets and community.',
+    photo: '/img/talent-jena-dominique.webp',
+    photoPosition: 'center 25%',
+  },
+  {
+    status: 'published',
+    name: 'Zap The DJ',
+    role: 'DJ & Producer',
+    city: 'Cincinnati',
+    bio: 'Cincinnati DJ, producer and curator whose genre-blending sets, rooted in bass, soul and lyrics, connect sounds across eras. He builds original event concepts where people discover music and connect across backgrounds.',
+    photo: '/img/talent-zap-the-dj.webp',
+    photoPosition: 'center 30%',
+  },
+  {
+    status: 'published',
+    name: 'DJ ReRe',
+    role: 'DJ & Emcee',
+    bio: "International DJ and emcee named among DJaneMag's Top 100 Female DJs, with stages from Rolling Loud to Formula 1. Founder of REmixed Events, @TheMixHer and @FirstSpinDJBootcamp, creating stages for women in music.",
+    photo: '/img/talent-dj-rere.webp',
+    photoPosition: 'center 20%',
   },
 
   // ── Held until confirmed ─────────────────────────────────────────────────

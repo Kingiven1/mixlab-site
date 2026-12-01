@@ -23,7 +23,7 @@ export default {
       {
         title: 'AI & Creative Technology',
         blurb: 'How AI and new tools are changing music, DJing and creative business, and how to use them without losing your originality.',
-        people: [{ name: 'Chudy Ejiofor' }, { name: 'Justin “CoolBlaze” Elliott' }, { name: 'Rachel Johnson Rheams' }],
+        people: [{ name: 'Chudy Ejiofor' }, { name: 'Justin “CoolBlaze” Elliott' }, { name: 'Rachel Johnson Rheams' }, { name: 'Gloria Gyakari', moderator: true }],
       },
       {
         title: 'Mental Health & Creative Wellbeing',
@@ -64,6 +64,9 @@ export default {
       { name: 'Domo' },
       { name: 'Sean Falyon' },
       { name: 'Blink Da Link' },
+      { name: 'Jena Dominique' },
+      { name: 'Zap The DJ' },
+      { name: 'DJ ReRe' },
     ],
   },
 };
