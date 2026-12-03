@@ -9,7 +9,8 @@ import Partners from './pages/Partners';
 import Guide from './pages/Guide';
 import LineupPage from './pages/LineupPage';
 import Evolution from './pages/Evolution';
-import { evolution } from './lib/content';
+import Today from './pages/Today';
+import { evolution, today } from './lib/content';
 import NotFound from './pages/NotFound';
 
 // Three main pages only. Everything else is a section, anchor or expandable detail.
@@ -49,6 +50,7 @@ export default function App() {
           <Route path="/partners" element={<Partners />} />
           <Route path="/lineup" element={<LineupPage />} />
           <Route path="/guide" element={<Guide />} />
+          <Route path={today.path} element={<Today />} />
           <Route path={evolution.path} element={<Evolution />} />
           <Route path="*" element={PREVIEW_EVOLUTION ? <Evolution /> : <NotFound />} />
         </Routes>

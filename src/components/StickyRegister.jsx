@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import RegisterButton from './RegisterButton';
-import { event, evolution } from '../lib/content';
+import { event, evolution, today } from '../lib/content';
 import { color, font } from '../styles/tokens';
 
 // Phone-only bottom bar. The body gets matching bottom padding (index.css) so
@@ -11,8 +11,8 @@ export default function StickyRegister() {
   const [hidden, setHidden] = useState(false);
   const { pathname } = useLocation();
 
-  // Off on the photo-wall exhibit: visitors are already at the event.
-  const off = pathname === evolution.path;
+  // Off on the photo-wall exhibit and the day-of schedule: visitors are already at the event.
+  const off = pathname === evolution.path || pathname === today.path;
 
   useEffect(() => {
     if (off) { document.body.classList.remove('has-sticky'); return; }

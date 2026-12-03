@@ -6,7 +6,7 @@ import Flyer from '../components/Flyer';
 import PartnerList from '../components/PartnerList';
 import { PerformerGrid } from '../components/Lineup';
 import { SectionHead, ScheduleList, ProvisionalNote, FAQList, TextLink } from '../components/Blocks';
-import { event, sponsors, hasRegistration, asset } from '../lib/content';
+import { event, sponsors, today, hasRegistration, asset } from '../lib/content';
 import { color, font, container, section, eyebrow, h1, h3, body, bodyLg, small, buttonGhost, buttonPrimary, radius, card } from '../styles/tokens';
 
 // Planned activities — short and inviting. Treated as planned until confirmed.
@@ -166,7 +166,10 @@ function Hero() {
             {event.hoursLabel && <>{event.hoursLabel}<br /></>}
             <span style={{ color: color.coral }}>{event.venue.name} · {event.venue.neighborhood}</span>
           </p>
-          <div className="ml-rise ml-rise-3" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '12px', marginTop: '32px' }}>
+          <Link to={today.path} className="ml-btn ml-rise ml-rise-3" style={{ ...buttonPrimary, marginTop: '32px', minHeight: '60px', fontSize: '20px', padding: '0 30px', borderRadius: '999px', maxWidth: '100%', boxSizing: 'border-box' }}>
+            Today's schedule →
+          </Link>
+          <div className="ml-rise ml-rise-3" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '12px', marginTop: '14px' }}>
             <RegisterButton />
             <Link to="/#expect" className="ml-btn ml-ghost" style={buttonGhost}>What to expect</Link>
           </div>

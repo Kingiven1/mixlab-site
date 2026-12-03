@@ -52,3 +52,7 @@ details[open] .ml-chev { transform: rotate(45deg); }
 /* Hero photo strip: 2 across on phones, 4 on desktop */
 .ml-photostrip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; }
 @media (min-width: 760px) { .ml-photostrip { grid-template-columns: repeat(4, 1fr); } }
+
+/* /schedule main-room timeline: time over title on phones, side by side wider */
+.ml-today-row { display: grid; gap: 8px; }
+@media (min-width: 640px) { .ml-today-row { grid-template-columns: 170px 1fr; gap: 24px; align-items: baseline; } }
