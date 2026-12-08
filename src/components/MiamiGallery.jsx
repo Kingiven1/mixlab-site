@@ -81,7 +81,7 @@ export default function MiamiGallery() {
           onClick={() => setOpen(null)}
           onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
           onTouchEnd={(e) => { if (touch.current === null) return; const dx = e.changedTouches[0].clientX - touch.current; touch.current = null; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); }}
-          style={{ position: 'fixed', inset: 0, zIndex: 300, background: 'rgba(18,2,6,0.97)', display: 'flex', flexDirection: 'column' }}
+          style={{ position: 'fixed', inset: 0, zIndex: 300, background: '#120206', display: 'flex', flexDirection: 'column' }}
         >
           <div onClick={(e) => e.stopPropagation()} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '14px 18px', gap: '12px' }}>
             <span style={{ ...luxe.label, color: color.creamSoft, fontSize: '11px' }}>{open + 1} / {photos.length}</span>
