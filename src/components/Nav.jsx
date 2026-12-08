@@ -1,14 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Logo from './Logo';
-import RegisterButton from './RegisterButton';
 import { color, font, container } from '../styles/tokens';
 
 const LINKS = [
-  { to: '/', label: 'Experience', end: true },
-  { to: '/lineup', label: 'Lineup' },
-  { to: '/guide', label: 'Guide' },
-  { to: '/partners', label: 'Partners' },
+  { to: '/#about', label: 'About' },
+  { to: '/#contact', label: 'Contact' },
 ];
 
 export default function Nav() {
@@ -55,13 +52,10 @@ export default function Nav() {
 
         <nav aria-label="Main" className="ml-nav" style={{ display: 'flex', alignItems: 'center', gap: 'clamp(8px, 2.6vw, 30px)', minWidth: 0 }}>
           {LINKS.map((l) => (
-            <NavLink key={l.to} to={l.to} end={l.end} style={linkStyle}>
+            <Link key={l.to} to={l.to} style={linkStyle}>
               {l.label}
-            </NavLink>
+            </Link>
           ))}
-          <span className="ml-desktop-only" style={{ marginLeft: '8px' }}>
-            <RegisterButton compact />
-          </span>
         </nav>
       </div>
     </header>

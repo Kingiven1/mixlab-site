@@ -1,11 +1,61 @@
 {
+  "redirects": [
+    {
+      "source": "/lineup",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/guide",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/partners",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/schedule",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/lineup/:path*",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/guide/:path*",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/partners/:path*",
+      "destination": "/#miami",
+      "permanent": false
+    },
+    {
+      "source": "/schedule/:path*",
+      "destination": "/#miami",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/img/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }

@@ -1,19 +1,17 @@
-import { BrowserRouter, HashRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, HashRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Nav from './components/Nav';
 import Footer from './components/Footer';
-import StickyRegister from './components/StickyRegister';
 import DraftBanner from './components/DraftBanner';
-import Experience from './pages/Experience';
-import Partners from './pages/Partners';
-import Guide from './pages/Guide';
-import LineupPage from './pages/LineupPage';
+import Home from './pages/Home';
 import Evolution from './pages/Evolution';
-import Today from './pages/Today';
-import { evolution, today } from './lib/content';
+import { evolution } from './lib/content';
 import NotFound from './pages/NotFound';
 
-// Three main pages only. Everything else is a section, anchor or expandable detail.
+// One ongoing homepage. The Miami event pages (Experience, Lineup, Guide,
+// Partners, Today) stay in src/pages for reference but are no longer routed;
+// their old URLs redirect to the Miami recap (vercel.json does this server-side).
+const OLD_EVENT_PATHS = ['/lineup', '/guide', '/partners', '/schedule'];
 // HashRouter is only used for the shareable preview build (VITE_HASH_ROUTER=1).
 const Router = import.meta.env.VITE_HASH_ROUTER === '1' ? HashRouter : BrowserRouter;
 
@@ -46,17 +44,13 @@ export default function App() {
       <Nav />
       <main id="main">
         <Routes>
-          <Route path="/" element={<Experience />} />
-          <Route path="/partners" element={<Partners />} />
-          <Route path="/lineup" element={<LineupPage />} />
-          <Route path="/guide" element={<Guide />} />
-          <Route path={today.path} element={<Today />} />
+          <Route path="/" element={<Home />} />
+          {OLD_EVENT_PATHS.map((p) => <Route key={p} path={p} element={<Navigate to="/#miami" replace />} />)}
           <Route path={evolution.path} element={<Evolution />} />
           <Route path="*" element={PREVIEW_EVOLUTION ? <Evolution /> : <NotFound />} />
         </Routes>
       </main>
       <Footer />
-      {!PREVIEW_EVOLUTION && <StickyRegister />}
     </Router>
   );
 }

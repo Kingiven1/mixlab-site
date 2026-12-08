@@ -56,3 +56,8 @@ details[open] .ml-chev { transform: rotate(45deg); }
 /* /schedule main-room timeline: time over title on phones, side by side wider */
 .ml-today-row { display: grid; gap: 8px; }
 @media (min-width: 640px) { .ml-today-row { grid-template-columns: 170px 1fr; gap: 24px; align-items: baseline; } }
+
+/* Homepage recap photos: stacked on phones, one row from tablet up. Full frames, no cropping. */
+.ml-photo-row { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 760px) { .ml-photo-row { grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; } }
+section[id] { scroll-margin-top: 72px; }
