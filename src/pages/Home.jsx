@@ -32,7 +32,7 @@ export default function Home() {
       <section style={{ background: color.bgDeep, marginTop: '-72px', paddingTop: '72px' }}>
         <div style={{ ...container, paddingTop: 'clamp(32px, 6vw, 72px)', paddingBottom: 'clamp(48px, 7vw, 88px)' }} className="ml-split">
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
-            <Logo height={200} style={{ height: 'clamp(120px, 20vw, 200px)', maxWidth: '100%' }} />
+            <Logo height={110} style={{ height: 'clamp(64px, 9vw, 110px)', maxWidth: '100%' }} />
             <h1 className="ml-rise" style={{ ...heading, fontSize: 'clamp(44px, 7vw, 88px)', marginTop: 'clamp(24px, 3vw, 36px)' }}>
               Step inside <span style={{ color: color.coral }}>the art of DJing.</span>
             </h1>

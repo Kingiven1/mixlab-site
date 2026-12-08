@@ -10,7 +10,7 @@ export default function Footer() {
       <div style={container}>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '40px' }}>
           <div>
-            <Logo height={72} />
+            <Logo height={36} />
           </div>
 
           <nav aria-label="Footer" style={{ display: 'flex', flexDirection: 'column' }}>

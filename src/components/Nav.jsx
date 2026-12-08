@@ -47,7 +47,7 @@ export default function Nav() {
     >
       <div style={{ ...container, height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
         <Link to="/" aria-label="The Mix Lab — home" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', flexShrink: 0 }}>
-          <Logo height={44} style={{ height: 'clamp(34px, 9vw, 44px)' }} />
+          <Logo height={30} style={{ height: 'clamp(22px, 6vw, 30px)' }} />
         </Link>
 
         <nav aria-label="Main" className="ml-nav" style={{ display: 'flex', alignItems: 'center', gap: 'clamp(8px, 2.6vw, 30px)', minWidth: 0 }}>
