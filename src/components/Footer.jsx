@@ -16,6 +16,7 @@ export default function Footer() {
 
           <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 32px' }}>
             <Link to="/#about" style={linkStyle}>About</Link>
+            <Link to="/#photos" style={linkStyle}>Photos</Link>
             <Link to="/#contact" style={linkStyle}>Contact</Link>
             <a href={`mailto:${event.contactEmail}`} style={{ ...linkStyle, textTransform: "none", letterSpacing: "0.08em", fontSize: "13px" }}>{event.contactEmail}</a>
             <a href={event.instagram} target="_blank" rel="noopener noreferrer" style={linkStyle}>Instagram · @globallynk</a>

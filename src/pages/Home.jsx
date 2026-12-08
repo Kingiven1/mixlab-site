@@ -11,6 +11,9 @@ import { color, luxe } from '../styles/tokens';
 
 export const SITE_TITLE = 'The Mix Lab | Music, Art & DJ Culture';
 
+// Finished Miami album lives on Pixieset (browsing + downloads happen there).
+const GALLERY_URL = 'https://kingiven.pixieset.com/themixlabmiamidebut/';
+
 const RECAP_PHOTOS = [
   { src: '/img/home/community-conversation.webp', w: 1400, h: 1012, alt: 'Guests in conversation at The Mix Lab during Miami Art Week' },
   { src: '/img/home/fly-guy-bpm-gallery.webp', w: 1400, h: 995, alt: 'Fly Guy art gallery at The Mix Lab in Miami' },
@@ -88,6 +91,18 @@ export default function Home() {
             <img key={p.src} src={asset(p.src)} width={p.w} height={p.h} alt={p.alt} loading="lazy" style={fullImg} />
           ))}
         </div>
+        {/* PHOTOS — compact link out to the Pixieset album (nav: Photos) */}
+        <div id="photos" aria-labelledby="photos-h" role="region" className="ml-gallery-cta" style={{ maxWidth: '1100px', margin: '0 auto', padding: `clamp(72px, 10vw, 120px) ${gutter} 0` }}>
+          <img src={asset('/img/home/hero-hands-on-dj-workshop.webp')} width="1800" height="1282" loading="lazy"
+            alt="A hands-on DJ workshop at The Mix Lab's Miami debut" style={fullImg} />
+          <div style={{ textAlign: 'center' }}>
+            <p style={kicker}>Photos</p>
+            <h2 id="photos-h" style={{ ...luxe.label, color: color.cream, fontSize: 'clamp(20px, 2.2vw, 26px)', letterSpacing: '0.24em', lineHeight: 1.3 }}>The Miami Debut</h2>
+            <p style={{ ...lead, marginTop: '20px' }}>A look inside our first gathering—DJs, creativity, culture and community.</p>
+            <a href={GALLERY_URL} target="_blank" rel="noopener noreferrer" className="ml-btn" style={{ ...btnSolid, marginTop: '32px' }}>View &amp; Download Photos</a>
+          </div>
+        </div>
+
         <div style={{ ...wrap, maxWidth: '1100px', padding: `clamp(64px, 9vw, 104px) ${gutter}` }}>
           <p style={{ ...luxe.label, color: color.creamDim, fontSize: '11px', marginBottom: '32px' }}>Miami debut collaborators</p>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: 'clamp(28px, 4.5vw, 56px)' }}>

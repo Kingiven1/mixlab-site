@@ -65,3 +65,8 @@ section[id] { scroll-margin-top: 72px; }
 /* Homepage recap strip: edge to edge, full frames (never cropped). Stacked on phones, one row from tablet up. */
 .ml-photo-strip { display: grid; grid-template-columns: 1fr; gap: 0; }
 @media (min-width: 760px) { .ml-photo-strip { grid-template-columns: repeat(3, 1fr); align-items: start; } }
+
+/* Photos (Pixieset) block: cover over text on phones, side by side from tablet up. Cover shown full-frame. */
+.ml-gallery-cta { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; box-sizing: border-box; }
+@media (min-width: 760px) { .ml-gallery-cta { grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 80px); } }
+#photos { scroll-margin-top: 72px; }

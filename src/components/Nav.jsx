@@ -5,6 +5,7 @@ import { color, container, luxe } from '../styles/tokens';
 
 const LINKS = [
   { to: '/#about', label: 'About' },
+  { to: '/#photos', label: 'Photos' },
   { to: '/#contact', label: 'Contact' },
 ];
 
