@@ -97,7 +97,7 @@ export default function Home() {
             <h2 id="photos-h" style={{ ...luxe.label, color: color.cream, fontSize: 'clamp(20px, 2.2vw, 26px)', letterSpacing: '0.24em', lineHeight: 1.3 }}>The Miami Debut</h2>
             <p style={{ ...lead, marginTop: '20px' }}>A look inside our first gathering—DJs, creativity, culture and community.</p>
           </div>
-          <Link to="/photos" aria-label="View the Miami Debut gallery" style={{ display: 'block', maxWidth: '1100px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
+          <Link to="/photos" aria-label="View the Miami Debut gallery" style={{ display: 'block', maxWidth: featured[2] > featured[1] ? '640px' : '1100px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
             <img src={photoSrc(featured[0], 'xxlarge')} width={featured[1]} height={featured[2]} loading="lazy"
               alt="The Mix Lab Miami Debut — featured photo" style={fullImg} />
           </Link>
