@@ -91,16 +91,21 @@ export default function Home() {
             <img key={p.src} src={asset(p.src)} width={p.w} height={p.h} alt={p.alt} loading="lazy" style={fullImg} />
           ))}
         </div>
-        {/* PHOTOS — compact link out to the Pixieset album (nav: Photos) */}
-        <div id="photos" aria-labelledby="photos-h" role="region" className="ml-gallery-cta" style={{ maxWidth: '1100px', margin: '0 auto', padding: `clamp(72px, 10vw, 120px) ${gutter} 0` }}>
-          <img src={asset('/img/home/hero-hands-on-dj-workshop.webp')} width="1800" height="1282" loading="lazy"
-            alt="A hands-on DJ workshop at The Mix Lab's Miami debut" style={fullImg} />
-          <div style={{ textAlign: 'center' }}>
+        {/* PHOTOS — the full Pixieset album embedded right here (browsing + downloads
+            run inside Pixieset's frame). Nav: Photos. */}
+        <div id="photos" role="region" aria-labelledby="photos-h" style={{ paddingTop: 'clamp(72px, 10vw, 120px)' }}>
+          <div style={wrap}>
             <p style={kicker}>Photos</p>
             <h2 id="photos-h" style={{ ...luxe.label, color: color.cream, fontSize: 'clamp(20px, 2.2vw, 26px)', letterSpacing: '0.24em', lineHeight: 1.3 }}>The Miami Debut</h2>
             <p style={{ ...lead, marginTop: '20px' }}>A look inside our first gathering—DJs, creativity, culture and community.</p>
-            <a href={GALLERY_URL} target="_blank" rel="noopener noreferrer" className="ml-btn" style={{ ...btnSolid, marginTop: '32px' }}>View &amp; Download Photos</a>
           </div>
+          <div style={{ maxWidth: '1280px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
+            <iframe src={GALLERY_URL} title="The Mix Lab — Miami Debut photo gallery" loading="lazy" allow="fullscreen" allowFullScreen
+              className="ml-gallery-frame" style={{ display: 'block', width: '100%', border: 0, background: color.bgDeep }} />
+          </div>
+          <p style={{ ...luxe.body, fontSize: '13px', textAlign: 'center', marginTop: '18px', padding: `0 ${gutter}` }}>
+            Trouble viewing? <a href={GALLERY_URL} target="_blank" rel="noopener noreferrer" style={{ color: color.coral }}>Open the full gallery</a>
+          </p>
         </div>
 
         <div style={{ ...wrap, maxWidth: '1100px', padding: `clamp(64px, 9vw, 104px) ${gutter}` }}>
