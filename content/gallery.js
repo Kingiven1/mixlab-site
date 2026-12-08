@@ -10,6 +10,8 @@
 export default {
   albumUrl: 'https://kingiven.pixieset.com/themixlabmiamidebut/',
   cdn: 'https://images.pixieset.com/',
+  // Which photo (0 = first) is featured on the homepage. Change to swap it.
+  featuredIndex: 0,
   photos: [
     ['260575921/0a176c516b16620fd28c0015a430040e', 2600, 1930],
     ['260575921/fcde34b93836b7ef7f88684cc32e670f', 1970, 2600],

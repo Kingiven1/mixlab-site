@@ -9,6 +9,9 @@ import { color, luxe } from '../styles/tokens';
 
 const STEP = 24;
 const src = (key, size) => `${gallery.cdn}${key}-${size}.jpg`;
+export const photoSrc = src;
+// Homepage feature: first album photo unless content/gallery.js sets featuredIndex.
+export const featured = gallery.photos[gallery.featuredIndex ?? 0];
 
 export default function MiamiGallery() {
   const photos = gallery.photos;

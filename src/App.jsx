@@ -4,6 +4,7 @@ import Nav from './components/Nav';
 import Footer from './components/Footer';
 import DraftBanner from './components/DraftBanner';
 import Home from './pages/Home';
+import Photos from './pages/Photos';
 import Evolution from './pages/Evolution';
 import { evolution } from './lib/content';
 import NotFound from './pages/NotFound';
@@ -45,6 +46,7 @@ export default function App() {
       <main id="main">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/photos" element={<Photos />} />
           {OLD_EVENT_PATHS.map((p) => <Route key={p} path={p} element={<Navigate to="/#miami" replace />} />)}
           <Route path={evolution.path} element={<Evolution />} />
           <Route path="*" element={PREVIEW_EVOLUTION ? <Evolution /> : <NotFound />} />

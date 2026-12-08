@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import Logo from '../components/Logo';
-import MiamiGallery from '../components/MiamiGallery';
+import { Link } from 'react-router-dom';
+import { photoSrc, featured } from '../components/MiamiGallery';
 import { event, sponsors, asset } from '../lib/content';
 import { color, luxe } from '../styles/tokens';
 
@@ -89,15 +90,19 @@ export default function Home() {
             <img key={p.src} src={asset(p.src)} width={p.w} height={p.h} alt={p.alt} loading="lazy" style={fullImg} />
           ))}
         </div>
-        {/* PHOTOS — the Miami Debut album shown right here (images served by Pixieset). Nav: Photos. */}
+        {/* PHOTOS — one featured photo; the full album lives on /photos. Nav: Photos. */}
         <div id="photos" role="region" aria-labelledby="photos-h" style={{ paddingTop: 'clamp(72px, 10vw, 120px)' }}>
           <div style={wrap}>
             <p style={kicker}>Photos</p>
             <h2 id="photos-h" style={{ ...luxe.label, color: color.cream, fontSize: 'clamp(20px, 2.2vw, 26px)', letterSpacing: '0.24em', lineHeight: 1.3 }}>The Miami Debut</h2>
             <p style={{ ...lead, marginTop: '20px' }}>A look inside our first gathering—DJs, creativity, culture and community.</p>
           </div>
-          <div style={{ maxWidth: '1200px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
-            <MiamiGallery />
+          <Link to="/photos" aria-label="View the Miami Debut gallery" style={{ display: 'block', maxWidth: '1100px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
+            <img src={photoSrc(featured[0], 'xxlarge')} width={featured[1]} height={featured[2]} loading="lazy"
+              alt="The Mix Lab Miami Debut — featured photo" style={fullImg} />
+          </Link>
+          <div style={{ textAlign: 'center', marginTop: 'clamp(28px, 4vw, 40px)' }}>
+            <Link to="/photos" className="ml-btn" style={btnSolid}>View the Gallery</Link>
           </div>
         </div>
 
