@@ -61,3 +61,7 @@ details[open] .ml-chev { transform: rotate(45deg); }
 .ml-photo-row { display: grid; grid-template-columns: 1fr; gap: 16px; }
 @media (min-width: 760px) { .ml-photo-row { grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; } }
 section[id] { scroll-margin-top: 72px; }
+
+/* Homepage recap strip: edge to edge, full frames (never cropped). Stacked on phones, one row from tablet up. */
+.ml-photo-strip { display: grid; grid-template-columns: 1fr; gap: 0; }
+@media (min-width: 760px) { .ml-photo-strip { grid-template-columns: repeat(3, 1fr); align-items: start; } }

@@ -8,12 +8,12 @@ export default function Footer() {
   return (
     <footer id="site-footer" style={{ background: color.bgDeep, borderTop: `1px solid ${color.line}`, padding: '48px 0 32px' }}>
       <div style={container}>
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '40px' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px', textAlign: 'center' }}>
           <div>
-            <Logo height={36} />
+            <Logo height={36} style={{ margin: '0 auto' }} />
           </div>
 
-          <nav aria-label="Footer" style={{ display: 'flex', flexDirection: 'column' }}>
+          <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 28px' }}>
             <Link to="/#about" style={linkStyle}>About</Link>
             <Link to="/#contact" style={linkStyle}>Contact</Link>
             <a href={`mailto:${event.contactEmail}`} style={linkStyle}>{event.contactEmail}</a>
@@ -21,7 +21,7 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div style={{ marginTop: '48px', paddingTop: '24px', borderTop: `1px solid ${color.line}`, display: 'flex', flexWrap: 'wrap', gap: '8px 24px', justifyContent: 'space-between' }}>
+        <div style={{ marginTop: '32px', paddingTop: '24px', borderTop: `1px solid ${color.line}`, display: 'flex', flexWrap: 'wrap', gap: '8px 24px', justifyContent: 'center', textAlign: 'center' }}>
           <p style={small}>Not affiliated with Art Basel.</p>
           <p style={small}>
             © 2026 GlobalLYNK ·{' '}
