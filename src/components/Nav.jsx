@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import Logo from './Logo';
-import { color, font, container } from '../styles/tokens';
+import { color, container, luxe } from '../styles/tokens';
 
 const LINKS = [
   { to: '/#about', label: 'About' },
@@ -19,19 +19,7 @@ export default function Nav() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const linkStyle = {
-    fontFamily: font.display,
-    fontWeight: 700,
-    fontSize: 'clamp(16px, 4.2vw, 18px)',
-    letterSpacing: '0.06em',
-    textTransform: 'uppercase',
-    textDecoration: 'none',
-    color: color.cream,
-    padding: '12px 2px',
-    minHeight: '44px',
-    display: 'inline-flex',
-    alignItems: 'center',
-  };
+  const linkStyle = { ...luxe.nav, padding: '12px 2px', minHeight: '44px', display: 'inline-flex', alignItems: 'center' };
 
   return (
     <header
@@ -47,10 +35,10 @@ export default function Nav() {
     >
       <div style={{ ...container, height: '72px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
         <Link to="/" aria-label="The Mix Lab — home" style={{ display: 'flex', alignItems: 'center', minHeight: '44px', flexShrink: 0 }}>
-          <Logo height={30} style={{ height: 'clamp(22px, 6vw, 30px)' }} />
+          <Logo height={26} style={{ height: 'clamp(20px, 5vw, 26px)' }} />
         </Link>
 
-        <nav aria-label="Main" className="ml-nav" style={{ display: 'flex', alignItems: 'center', gap: 'clamp(8px, 2.6vw, 30px)', minWidth: 0 }}>
+        <nav aria-label="Main" className="ml-nav" style={{ display: 'flex', alignItems: 'center', gap: 'clamp(20px, 4vw, 40px)', minWidth: 0 }}>
           {LINKS.map((l) => (
             <Link key={l.to} to={l.to} style={linkStyle}>
               {l.label}

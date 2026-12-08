@@ -86,3 +86,19 @@ export const buttonPrimary = { ...btnBase, background: color.coral, color: color
 export const buttonGhost = { ...btnBase, background: 'transparent', color: color.cream, borderColor: 'rgba(255,242,219,0.45)' };
 
 export const card = { background: color.surface, borderRadius: radius.md, border: `1px solid ${color.line}` };
+
+// ── Luxe homepage type (Jost: geometric, Futura-like). Used by the homepage,
+// nav and footer. Smaller, lighter, more air; caps only for small tracked labels.
+const luxeFont = "'Jost', 'Futura', 'Avenir Next', -apple-system, sans-serif";
+export const luxe = {
+  font: luxeFont,
+  label: { fontFamily: luxeFont, fontWeight: 500, fontSize: '12px', letterSpacing: '0.28em', textTransform: 'uppercase', color: color.coral, margin: 0 },
+  heading: { textWrap: 'balance', fontFamily: luxeFont, fontWeight: 400, fontSize: 'clamp(30px, 3.6vw, 46px)', lineHeight: 1.15, letterSpacing: '-0.005em', color: color.cream, margin: 0 },
+  body: { textWrap: 'pretty', fontFamily: luxeFont, fontWeight: 300, fontSize: 'clamp(16px, 1.25vw, 18px)', lineHeight: 1.8, color: color.creamSoft, margin: 0 },
+  button: {
+    display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '48px', padding: '0 30px',
+    fontFamily: luxeFont, fontWeight: 500, fontSize: '12px', letterSpacing: '0.24em', textTransform: 'uppercase',
+    textDecoration: 'none', borderRadius: '999px', border: '1px solid', boxSizing: 'border-box', cursor: 'pointer',
+  },
+  nav: { fontFamily: luxeFont, fontWeight: 500, fontSize: '12px', letterSpacing: '0.24em', textTransform: 'uppercase', color: color.cream, textDecoration: 'none' },
+};

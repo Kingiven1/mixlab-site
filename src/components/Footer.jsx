@@ -1,22 +1,23 @@
 import { Link } from 'react-router-dom';
 import Logo from './Logo';
 import { event } from '../lib/content';
-import { color, font, container, small, body } from '../styles/tokens';
+import { color, container, luxe } from '../styles/tokens';
 
 export default function Footer() {
-  const linkStyle = { ...body, color: color.cream, textDecoration: 'none', fontSize: '15px', minHeight: '44px', display: 'inline-flex', alignItems: 'center' };
+  const linkStyle = { ...luxe.nav, fontSize: '11px', color: color.creamSoft, minHeight: '44px', display: 'inline-flex', alignItems: 'center' };
+  const small = { ...luxe.body, fontSize: '12px', color: color.creamDim, letterSpacing: '0.04em' };
   return (
-    <footer id="site-footer" style={{ background: color.bgDeep, borderTop: `1px solid ${color.line}`, padding: '48px 0 32px' }}>
+    <footer id="site-footer" style={{ background: color.bgDeep, borderTop: `1px solid ${color.line}`, padding: '72px 0 40px' }}>
       <div style={container}>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px', textAlign: 'center' }}>
           <div>
-            <Logo height={36} style={{ margin: '0 auto' }} />
+            <Logo height={30} style={{ margin: '0 auto' }} />
           </div>
 
-          <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 28px' }}>
+          <nav aria-label="Footer" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 32px' }}>
             <Link to="/#about" style={linkStyle}>About</Link>
             <Link to="/#contact" style={linkStyle}>Contact</Link>
-            <a href={`mailto:${event.contactEmail}`} style={linkStyle}>{event.contactEmail}</a>
+            <a href={`mailto:${event.contactEmail}`} style={{ ...linkStyle, textTransform: "none", letterSpacing: "0.08em", fontSize: "13px" }}>{event.contactEmail}</a>
             <a href={event.instagram} target="_blank" rel="noopener noreferrer" style={linkStyle}>Instagram · @globallynk</a>
           </nav>
         </div>
