@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import Logo from '../components/Logo';
+import MiamiGallery from '../components/MiamiGallery';
 import { event, sponsors, asset } from '../lib/content';
 import { color, luxe } from '../styles/tokens';
 
@@ -10,9 +11,6 @@ import { color, luxe } from '../styles/tokens';
 // (old URLs redirect to #miami — see vercel.json and App.jsx).
 
 export const SITE_TITLE = 'The Mix Lab | Music, Art & DJ Culture';
-
-// Finished Miami album lives on Pixieset (browsing + downloads happen there).
-const GALLERY_URL = 'https://kingiven.pixieset.com/themixlabmiamidebut/';
 
 const RECAP_PHOTOS = [
   { src: '/img/home/community-conversation.webp', w: 1400, h: 1012, alt: 'Guests in conversation at The Mix Lab during Miami Art Week' },
@@ -91,15 +89,15 @@ export default function Home() {
             <img key={p.src} src={asset(p.src)} width={p.w} height={p.h} alt={p.alt} loading="lazy" style={fullImg} />
           ))}
         </div>
-        {/* PHOTOS — compact link out to the Pixieset album (nav: Photos) */}
-        <div id="photos" aria-labelledby="photos-h" role="region" className="ml-gallery-cta" style={{ maxWidth: '1100px', margin: '0 auto', padding: `clamp(72px, 10vw, 120px) ${gutter} 0` }}>
-          <img src={asset('/img/home/hero-hands-on-dj-workshop.webp')} width="1800" height="1282" loading="lazy"
-            alt="A hands-on DJ workshop at The Mix Lab's Miami debut" style={fullImg} />
-          <div style={{ textAlign: 'center' }}>
+        {/* PHOTOS — the Miami Debut album shown right here (images served by Pixieset). Nav: Photos. */}
+        <div id="photos" role="region" aria-labelledby="photos-h" style={{ paddingTop: 'clamp(72px, 10vw, 120px)' }}>
+          <div style={wrap}>
             <p style={kicker}>Photos</p>
             <h2 id="photos-h" style={{ ...luxe.label, color: color.cream, fontSize: 'clamp(20px, 2.2vw, 26px)', letterSpacing: '0.24em', lineHeight: 1.3 }}>The Miami Debut</h2>
             <p style={{ ...lead, marginTop: '20px' }}>A look inside our first gathering—DJs, creativity, culture and community.</p>
-            <a href={GALLERY_URL} target="_blank" rel="noopener noreferrer" className="ml-btn" style={{ ...btnSolid, marginTop: '32px' }}>View &amp; Download Photos</a>
+          </div>
+          <div style={{ maxWidth: '1200px', margin: 'clamp(36px, 5vw, 56px) auto 0', padding: `0 ${gutter}`, boxSizing: 'border-box' }}>
+            <MiamiGallery />
           </div>
         </div>
 

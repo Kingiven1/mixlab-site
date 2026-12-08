@@ -70,3 +70,17 @@ section[id] { scroll-margin-top: 72px; }
 .ml-gallery-cta { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; box-sizing: border-box; }
 @media (min-width: 760px) { .ml-gallery-cta { grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 80px); } }
 #photos { scroll-margin-top: 72px; }
+
+/* Miami Debut gallery: full-frame photos in balanced columns (no cropping). */
+.ml-masonry { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 10px; }
+@media (min-width: 700px) { .ml-masonry { columns: 3; column-gap: 14px; } }
+.ml-masonry li { break-inside: avoid; margin: 0 0 10px; }
+@media (min-width: 700px) { .ml-masonry li { margin-bottom: 14px; } }
+.ml-masonry-btn { display: block; width: 100%; padding: 0; border: 0; background: #31131A; cursor: zoom-in; }
+.ml-masonry-btn img { display: block; width: 100%; height: auto; transition: opacity .2s ease; }
+.ml-masonry-btn:hover img { opacity: .88; }
+.ml-masonry-btn:focus-visible { outline: 2px solid #FF5B5D; outline-offset: 2px; }
+.ml-lb-btn { background: transparent; border: 0; color: #FFF2DB; font-size: 22px; line-height: 1; width: 44px; height: 44px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.ml-lb-prev, .ml-lb-next { position: absolute; top: 50%; transform: translateY(-50%); font-size: 44px; width: 56px; height: 72px; }
+.ml-lb-prev { left: 4px; } .ml-lb-next { right: 4px; }
+@media (max-width: 699px) { .ml-lb-prev, .ml-lb-next { display: none; } }
